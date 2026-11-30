@@ -1,6 +1,27 @@
 {
-  "contentVersion": 1795805207752,
+  "contentVersion": 1796053554665,
   "entries": [
+    {
+      "id": "custom_1796053552169",
+      "title": "Oyster Mushroom",
+      "subtitle": "Pleurotus ostreatus",
+      "category": "Plants",
+      "route": "Rainforest Interior",
+      "elevation": "Found on decaying hardwood logs throughout the moist lower and middle elevations of the St. Kitts rainforest interior.",
+      "tip": "Wild oyster mushrooms play a vital role as primary decomposers in Caribbean forest ecosystems, breaking down fallen timber to enrich the soil.",
+      "toxic": true,
+      "summary": "Oyster mushrooms are saprotrophic fungi commonly found growing in shelf-like clusters on decaying hardwood trees and fallen logs in damp forest environments. In St. Kitts, they thrive in the humid microclimates of the rainforest interior following heavy tropical rains.",
+      "notes": "While many wood-decaying fungi in tropical forests are unpalatable or tough, wild Pleurotus species are globally prized edibles. However, foragers in St. Kitts and Nevis should always exercise extreme caution and rely on expert local mycological guidance, as look-alike toxic white-spored mushrooms can occasionally inhabit similar decaying wood substrates.",
+      "image": "https://rogersecosai.rashidirogers.workers.dev/photos/custom_1796053552169_1796053553358.jpg",
+      "tags": [
+        "fungi",
+        "mushroom",
+        "rainforest",
+        "decomposer",
+        "wildlife",
+        "google-ai"
+      ]
+    },
     {
       "id": "custom_1795805204993",
       "title": "Cape Francais Stalkgrass",
