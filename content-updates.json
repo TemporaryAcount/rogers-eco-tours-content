@@ -1,6 +1,24 @@
 {
-  "contentVersion": 1796053554665,
+  "contentVersion": 1796384212589,
   "entries": [
+    {
+      "id": "custom_1796384209314",
+      "title": "Little bell",
+      "subtitle": "Ipomoea triloba",
+      "category": "Plants",
+      "route": "Rainforest Interior",
+      "elevation": "St. Kitts & Nevis Flora",
+      "tip": "Member of the Convolvulaceae family (70% Pl@ntNet match).",
+      "toxic": false,
+      "summary": "Ipomoea triloba is a species of Ipomoea morning glory known by several common names, including littlebell and Aiea morning glory. It is native to the tropical Americas, but it is widespread in warm areas of the world, where it is an introduced species and often a noxious weed. This is a fast-growing, vining, annual herb producing long, thin stems with ivy...",
+      "notes": "Identified via Pl@ntNet botanical vision (70% match).\n\nOther Pl@ntNet candidates: Whitestar morning glory (9%), Tievine (7%).",
+      "image": "https://rogersecosai.rashidirogers.workers.dev/photos/custom_1796384209314_1796384211459.jpg",
+      "tags": [
+        "plantnet",
+        "convolvulaceae",
+        "flora"
+      ]
+    },
     {
       "id": "custom_1796053552169",
       "title": "Oyster Mushroom",
