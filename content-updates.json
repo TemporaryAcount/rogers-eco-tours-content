@@ -1,6 +1,24 @@
 {
-  "contentVersion": 1796384212589,
+  "contentVersion": 1796492822578,
   "entries": [
+    {
+      "id": "custom_1796492820863",
+      "title": "Chinese ixora",
+      "subtitle": "Ixora chinensis",
+      "category": "Plants",
+      "route": "Rainforest Interior",
+      "elevation": "St. Kitts & Nevis Flora",
+      "tip": "Member of the Rubiaceae family (53% Pl@ntNet match).",
+      "toxic": false,
+      "summary": "Ixora chinensis, commonly known as Chinese ixora, is a species of plant of the genus Ixora. It is a shrub native to southeastern China, Indochina, and the Philippines.",
+      "notes": "Identified via Pl@ntNet botanical vision (53% match).\n\nOther Pl@ntNet candidates: Scarlet Jungleflame (28%), Javanese ixora (10%).",
+      "image": "https://rogersecosai.rashidirogers.workers.dev/photos/custom_1796492820863_1796492821514.jpg",
+      "tags": [
+        "plantnet",
+        "rubiaceae",
+        "flora"
+      ]
+    },
     {
       "id": "custom_1796384209314",
       "title": "Little bell",
