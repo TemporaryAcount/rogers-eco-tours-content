@@ -1,6 +1,24 @@
 {
-  "contentVersion": 1796492822578,
+  "contentVersion": 1796837293568,
   "entries": [
+    {
+      "id": "custom_1796837278921",
+      "title": "Philippine Ground Orchid",
+      "subtitle": "Spathoglottis plicata",
+      "category": "Plants",
+      "route": "Rainforest Interior",
+      "elevation": "St. Kitts & Nevis Flora",
+      "tip": "Member of the Orchidaceae family (69% Pl@ntNet match).",
+      "toxic": false,
+      "summary": "Spathoglottis plicata, commonly known as the Philippine ground orchid, or large purple orchid is an evergreen, terrestrial plant with crowded pseudobulbs, three or four large, pleated leaves and up to forty resupinate, pink to purple flowers. It is found from tropical and subtropical Asia to Australia and the western Pacific including Tonga and Samoa.",
+      "notes": "Identified via Pl@ntNet botanical vision (69% match).\n\nOther Pl@ntNet candidates: Bhakti (6%), Masuca Christmas Orchid (1%).",
+      "image": "https://rogersecosai.rashidirogers.workers.dev/photos/custom_1796837278921_1796837291210.jpg",
+      "tags": [
+        "plantnet",
+        "orchidaceae",
+        "flora"
+      ]
+    },
     {
       "id": "custom_1796492820863",
       "title": "Chinese ixora",
